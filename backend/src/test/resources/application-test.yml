@@ -1,0 +1,15 @@
+de:
+  flapdoodle:
+    mongodb:
+      embedded:
+        version: 7.0.14
+
+catalog:
+  seed:
+    # fixtures + a handful of generated rows is enough for behaviour tests
+    generated-count: 30
+
+logging:
+  level:
+    "[de.flapdoodle]": warn
+    "[org.mongodb.driver]": warn
