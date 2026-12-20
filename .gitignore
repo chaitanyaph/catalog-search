@@ -1,0 +1,13 @@
+# backend
+backend/target/
+*.class
+
+# frontend
+frontend/node_modules/
+frontend/dist/
+
+# editors / os
+.idea/
+.vscode/
+*.iml
+.DS_Store
